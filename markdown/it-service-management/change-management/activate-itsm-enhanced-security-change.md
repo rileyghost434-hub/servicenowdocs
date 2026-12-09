@@ -1,0 +1,41 @@
+---
+title: Activate ITSM Enhanced Security Features for Change Management
+description: Activate the ITSM Enhanced Security Features plugin to prevent unauthorized access to change-related tables with deny-unless ACLs.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/it-service-management/change-management/activate-itsm-enhanced-security-change.html
+release: brazil
+product: Change Management
+classification: change-management
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [ITSM Enhanced Security Features for Change Management, Reference, Change Management, IT Service Management]
+---
+
+# Activate ITSM Enhanced Security Features for Change Management
+
+Activate the ITSM Enhanced Security Features plugin to prevent unauthorized access to change-related tables with deny-unless ACLs.
+
+## Before you begin
+
+Role required: admin
+
+**Note:** A user with the admin role can install and activate this plugin through a support request.
+
+## Procedure
+
+1.  Navigate to **All** &gt; **System Applications** &gt; **All Available Applications** &gt; **All**.
+
+2.  Find the plugin using the filter criteria and search bar.
+
+    You can search for the plugin by its name or ID. If you cannot find a plugin, you might have to request it from ServiceNow personnel.
+
+3.  Select **Install** to start the installation process.
+
+    **Note:** When domain separation and delegated admin are enabled in an instance, the administrative user must be in the **global** domain. Otherwise, the following error appears: `Application installation is unavailable because another operation is running: Plugin Activation for <plugin name>.`
+
+    You will see a message after installation is completed. For information about the components installed with a plugin, see [Find components installed with an application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/find-components.md).
+
+
+**Parent Topic:**[ITSM Enhanced Security Features for Change Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/change-management/features-itsm-enhanced-security-change.md)
+

@@ -1,0 +1,32 @@
+---
+title: Walk-up Experience for guest users
+description: Let guest users book and manage walk-up appointments online from the Consumer Service Portal or Customer Service Portal home page.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/customer-service-management/customer-self-service-and-omnichannel-engagement/csm-walkup-guest-store-app.html
+release: brazil
+product: Customer Self-service and Omnichannel Engagement
+classification: customer-self-service-and-omnichannel-engagement
+topic_type: concept
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Walk-up Experience for Customer Service Management, Configure Walk-up Experience for Customer Service Management, Set up self-service, Configure, Customer Service Management]
+---
+
+# Walk-up Experience for guest users
+
+Let guest users book and manage walk-up appointments online from the Consumer Service Portal or Customer Service Portal home page.
+
+## Request apps on the Store
+
+Visit the [ServiceNow Store](https://store.servicenow.com/sn_appstore_store.do#!/store/home) to view all the available apps, and for information about submitting requests to the store. For cumulative release notes information for all released apps, see the [ServiceNow Store version history release notes](https://www.servicenow.com/docs/r/store-release-notes/sn-store-release-notes.html).
+
+## Requirements to use Walk-up Experience for guest users
+
+Note the following requirements for guest users to be able to use Walk-up Experience:
+
+-   The Guest Walk-up Experience for Customer Service store app must be installed. For more information on installing the store application, see [Install a ServiceNow Store application](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/installing-applications-in-application-manager.md).
+-   The com.snc.walkup\_for\_csm plugin must be activated. For more information on activating a plugin, see [Activate a plugin](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/t_ActivateAPlugin.md).
+-   The Walk-up Check-in widget must be configured. For more information, see [Add a walk-up link to the Service Portal home page](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-self-service-and-omnichannel-engagement/csm-walkup-add-checkin-icon.md).
+
+**Parent Topic:**[Walk-up Experience for Customer Service Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/customer-service-management/customer-self-service-and-omnichannel-engagement/csm-walkup-experience.md)
+

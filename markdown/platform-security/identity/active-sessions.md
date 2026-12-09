@@ -1,0 +1,26 @@
+---
+title: Viewing active sessions in Identity Center
+description: Displays the information about the user sessions.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/platform-security/identity/active-sessions.html
+release: brazil
+product: Identity
+classification: identity
+topic_type: concept
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Identity Center for users, Identity Center, Identity]
+---
+
+# Viewing active sessions in Identity Center
+
+Displays the information about the user sessions.
+
+Active sessions are the sessions that are open on the current  ServiceNow®  instance with different browsers or devices.
+
+The **Active Sessions** tab in the Identity Center helps you to identify your sessions based on the browser, IP address, and session ID. Using this information you can take required actions such as extending or terminating the session.
+
+Using this information can help determine if the sessions are real and not a security concern.
+
+\[Omitted image "active-sessions.png"\] Alt text: Active Sessions
+

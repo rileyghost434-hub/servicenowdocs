@@ -1,0 +1,24 @@
+---
+title: Policies reference
+description: Reference topics provide additional information about threat types and where Super Intelligence Control Tower policies are enforced.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/intelligent-experiences/gov-pol-reference.html
+release: brazil
+topic_type: concept
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+keywords: [ServiceNow Otto, AI Agents, generative AI, agentic AI, reference]
+breadcrumb: [Controlling AI asset usage, Govern AI assets, Super Intelligence Control Tower, Establishing AI governance, Enable AI Experiences]
+---
+
+# Policies reference
+
+Reference topics provide additional information about threat types and where Super Intelligence Control Tower policies are enforced.
+
+-   **[Threat types](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-threat-categories.md)**  
+Threat types available in a Threat Response policy.
+-   **[Control enforcement points](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-enforcement-points.md)**  
+The systems that Super Intelligence Control Tower policies can act on.
+
+**Parent Topic:**[Controlling AI asset usage](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/gov-pol-landing.md)
+

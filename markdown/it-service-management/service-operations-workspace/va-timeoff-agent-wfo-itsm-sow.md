@@ -1,0 +1,59 @@
+---
+title: Request time off using ITSM Virtual Agent
+description: Create and submit a time-off request by using the ITSM Virtual Agent, which routes the request to your manager for approval. Enter keywords or use Natural Language Understanding in the chat.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/it-service-management/service-operations-workspace/va-timeoff-agent-wfo-itsm-sow.html
+release: brazil
+product: Service Operations Workspace
+classification: service-operations-workspace
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Service Operations Workspace - Scheduling, Workforce Optimization for ITSM in the Service Operations Workspace, Optimizing IT services in your organization, Service Operations Workspace for ITSM, IT Service Management]
+---
+
+# Request time off using ITSM Virtual Agent
+
+Create and submit a time-off request by using the ITSM Virtual Agent, which routes the request to your manager for approval. Enter keywords or use Natural Language Understanding in the chat.
+
+## Before you begin
+
+The ITSM Virtual Agent Conversation Topics \(com.snc.itsm.virtualagent\) plugin must be enabled.
+
+**Note:** To search shifts and schedules, you must [generate the text index](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/platform-administration/index-multiple-tables.md) for the Topic \[sys\_cs\_topic\] table before you start using the ITSM Virtual Agent for making time off requests.
+
+Before you can use [\(Legacy\) Natural Language Understanding](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/nlu-landing.md) to make time-off requests, the Time Off Request NLU model must be [trained](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/test-train-nlu-model.md) and [published](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/intelligent-experiences/publish-nlu-model.md).
+
+Role required: sn\_shift\_planning.agent
+
+## Procedure
+
+1.  Navigate to **All** &gt; **Service Portal** &gt; **Service Portal Home**.
+
+2.  Select the chat icon.
+
+3.  In the chat window, do one of the following to create the request:
+
+    -   To use keywords, enter *time off*, *vacation*, or similar keywords.
+    -   To use Natural Language Understanding, enter an [utterance](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/conversational-interfaces/va-NLU.md).
+4.  Select the Time Off Request topic.
+
+    The calendar appears with the message, "When do you want to start your time off?"
+
+5.  Select the start date and time for your time-off request and select **Select**.
+
+    The calendar appears with the message, "When do you want to end your time off?"
+
+6.  Select the end date and time for your time-off request and select **Select**.
+
+    The "Would you like to enter the reason for your time off?" message appears.
+
+7.  Select **Yes** and enter the reason for taking time off and select **Enter**.
+
+    The message, "Your time-off request has been submitted and is in your manager's approval queue," appears.
+
+8.  To view the submitted request on your calendar, select **View submitted request \(Request Number\)**.
+
+
+**Parent Topic:**[Service Operations Workspace - Scheduling](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-service-management/service-operations-workspace/itsm-sow-workspace-scheduling.md)
+

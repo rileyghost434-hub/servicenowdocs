@@ -1,0 +1,42 @@
+---
+title: View export job status
+description: Check the status of an export job for product catalog or pricing entities to see if it's in progress or completed.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/order-management/view-export-job-status.html
+release: brazil
+topic_type: task
+last_updated: "2026-11-17"
+reading_time_minutes: 1
+breadcrumb: [Exporting and importing product catalog entities, Configuring product offerings and catalogs, Lead-to-cash foundation apps, Configure, Sales Customer Relationship Management]
+---
+
+# View export job status
+
+Check the status of an export job for product catalog or pricing entities to see if it's in progress or completed.
+
+## Before you begin
+
+Role required: sn\_prd\_pm.product\_catalog\_admin for catalog entities, sn\_csm\_pricing.pricelist\_administrator for pricing entities
+
+## Procedure
+
+1.  In the **CRM Workspace**, select the List icon \[Omitted image "list-outline-24.svg"\] Alt text:.
+
+2.  Navigate to **Export** &gt; **Export Entities**.
+
+    The **Export Entities** list shows the status of export jobs.
+
+3.  In the **State** column for the export job, view the status.
+
+
+## What to do next
+
+If the export job is complete, [import the product catalog entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/import-product-catalog-entities.md) or [import the pricing entities](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/import-pricing-entities.md) to your target instance.
+
+**Related topics**  
+
+
+[Using product catalogs](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/using-product-catalog.md)
+
+[Product Catalog Management](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/order-management/product-catalog-managment.md)
+

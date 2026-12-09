@@ -1,0 +1,28 @@
+---
+title: Customizing other mobile settings for ITOM Mobile Agent
+description: Learn how to customize your mobile experience further. Configure actionable notifications, set custom notification tones, and override the Do Not Disturb setting for critical issues to help your teams stay informed.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/it-operations-management/service-reliability-management/itom-mobile-other-customizations.html
+release: brazil
+product: Service Reliability Management
+classification: service-reliability-management
+topic_type: reference
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Configure, ITOM Mobile Agent, Service Reliability Management, ITOM AIOps, IT Operations Management]
+---
+
+# Customizing other mobile settings for ITOM Mobile Agent
+
+Learn how to customize your mobile experience further. Configure actionable notifications, set custom notification tones, and override the Do Not Disturb setting for critical issues to help your teams stay informed.
+
+## Explore other settings
+
+ITOM Mobile Agent auto-integrates with ITSM Mobile Agent, letting you manage alerts, incidents, and on-call schedules from the same mobile app. Visit the following ITSM Mobile Agent documentation to learn about customizing mobile notifications.
+
+-   
+-   
+-   
+-   
+-   
+

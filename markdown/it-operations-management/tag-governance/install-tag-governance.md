@@ -1,0 +1,36 @@
+---
+title: Install the application
+description: Install the Tag Governance app to execute tag audits, view the Tag Data Governance dashboard, and perform tag remediation.
+locale: en-US
+canonical_url: https://www.servicenow.com/docs/r/it-operations-management/tag-governance/install-tag-governance.html
+release: brazil
+product: Tag Governance
+classification: tag-governance
+topic_type: task
+last_updated: "2026-09-10"
+reading_time_minutes: 1
+breadcrumb: [Configure, Tag Governance, ITOM Visibility, IT Operations Management]
+---
+
+# Install the application
+
+Install the Tag Governance app to execute tag audits, view the Tag Data Governance dashboard, and perform tag remediation.
+
+## Before you begin
+
+-   Ensure that you use the Discovery and Service Mapping Patterns for tag-based discovery.
+-   Install the ServiceNow Cloud Access Interface app for cloud remediation.
+
+Role required: sn\_itom\_tag.tag\_governance\_admin, admin
+
+## Procedure
+
+1.  Navigate to **All** &gt; **System Applications** &gt; **ServiceNow Store**.
+
+2.  Use the search box to find the Tag Governance application and select **Install**.
+
+
+## What to do next
+
+Configure Tag Governance policies to run on discovered resources. See [Configure tag policies](https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/brazil/markdown/it-operations-management/tag-governance/configure-tag-governance-policy.md).
+
